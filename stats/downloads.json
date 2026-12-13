@@ -3,12 +3,12 @@
   "owner": "Bearsampp",
   "repo": "module-ngrok",
   "visibility": "public",
-  "generatedAt": "2026-12-12T13:57:03.850Z",
+  "generatedAt": "2026-12-13T12:02:13.092Z",
   "stats": {
-    "total": 1200,
-    "day": 0,
-    "week": 41,
-    "month": 304
+    "total": 1201,
+    "day": 1,
+    "week": 42,
+    "month": 277
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 65,
+    "count": 66,
     "firstDate": "2026-10-07",
-    "lastDate": "2026-12-12",
+    "lastDate": "2026-12-13",
     "series": {
       "2026-10-07": 642,
       "2026-10-08": 642,
@@ -85,7 +85,8 @@
       "2026-12-09": 1200,
       "2026-12-10": 1200,
       "2026-12-11": 1200,
-      "2026-12-12": 1200
+      "2026-12-12": 1200,
+      "2026-12-13": 1201
     }
   },
   "profile": {
